@@ -1,0 +1,63 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 80px;
+}
+.nav-links{
+    display: flex;
+    font-size: 20px;
+    color: black;
+    gap: 90px;
+}
+.nav-links a{
+    text-decoration: none;
+    color: black;
+}
+.shop{
+    margin-top: 15px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.Order-complete{
+    margin-top: 80px;
+}
+.Order-complete p{
+    font-size: 25px;
+}
+.Your-order{
+    margin-left: 0px;
+}
+.shop h2{
+    font-size: 46px;
+    color: rgb(215, 209, 209); 
+}
+.Real-Americans p{
+    font-weight: 500;
+    font-size: 18px;
+    /* padding-top: 20px; */
+}
+.hero{
+ border: 1px solid rgba(90, 86, 86, 0.829);
+}
+ .Price hr{
+    color: black;
+ }
+ .Price p{
+    font-weight: 600;
+    font-size: 20px;
+ }
+.Price span{
+    padding-left: 120px;
+}
+.Total{ 
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 170px;
+    margin-top: 0;
+}

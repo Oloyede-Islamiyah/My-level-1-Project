@@ -1,0 +1,113 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 80px;
+}
+.nav-links{
+    display: flex;
+    font-size: 20px;
+    color: black;
+    gap: 130px;
+}
+.nav-links a{
+    text-decoration: none;
+    color: black;
+}
+.shop{
+    margin-top: 15px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.shop h2{
+    font-size: 46px;
+    color: rgb(215, 209, 209); 
+}
+.cart{
+    align-items: center;
+    justify-content: center;
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 350px;
+  background-color: #fff;
+  /* padding: 10px; */
+  border-radius: 25px;
+  position: relative;
+  align-items: center;
+  margin-left: 500px;
+}
+.col{
+   padding: 0px 10px 30px 30px;
+   color: blue;
+}
+.signin {
+  text-align: center;
+}
+.signin a {
+  color: royalblue;
+}
+.signin a:hover {
+  text-decoration: underline royalblue;
+}
+.form img{
+    width: 150px;
+    margin-bottom: 15px;
+}
+.signup {
+  border: none;
+  outline: none;
+  background-color: #f3687f;
+  width: 120px;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 16px;
+  transform: .3s ease;
+  box-shadow: 2px 4px 1px rgba(11, 1, 1, 0.256) ;
+}
+
+/* footer */
+.logo{
+       background-image: url(Images/Rectangle\ 80.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 250px;
+    background-color: black;
+}
+.logo{
+   padding: 20px 550px ;
+}
+.logo img{
+      width: 270px; 
+}
+.footer {
+    background-color: black;
+}
+.footer-list{
+    justify-content: center;
+    text-align: center;
+    background-color: black;
+    padding: 8px 60px;
+    gap: 20px;
+}
+.google-store{
+gap: 20px;
+}
+.list li{
+    list-style: none;
+    font-size: 20px;
+}
+.last-footer{
+background-color: black;
+padding-top: 20px;
+}
+.last-footer p{
+    font-size: 20px;
+}

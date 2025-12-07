@@ -1,0 +1,1055 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 80px;
+    align-items: center;
+}
+.nav-links{
+    display: flex;
+    font-size: 20px;
+    color: white;
+    gap: 80px;
+}
+.hero{
+    display: none;
+}
+.log {
+    display: none;
+}
+.logg {
+    display: none;
+}
+.nav-links {
+    display: flex;
+    font-size: 20px;
+    color: white;
+    gap: 130px;
+}
+.nav-links a{
+    text-decoration: none;
+    color: white;
+}
+.login{
+    border: 2px solid #f06d82;
+    border-radius: 2%;
+}
+.hero-section{
+    background-image:linear-gradient(rgba(0, 0, 0, 0.7),rgba(0, 0, 0, 0.7)), url(Images/ae9efe62c7c4e1eac66a5bf1b3cc7dd7b1435760.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+.hero-section h2{
+    font-size: 40px;
+    font-weight: 400;
+    color: white;
+}
+.genre {
+    padding: 30px 100px;
+}
+    .card-img-overlay h5 {
+        font-size: 24px;
+        margin-top: 45%;
+        background-color: rgba(0, 0, 0, 0.68);
+        text-align: center;
+        color: white;
+        padding: 7px 0px;
+    }
+   .card-img-overlay {
+        margin-top: -45px;
+    }
+.genre h3 {
+    font-size: 40px;
+    font-weight: 600;
+}
+
+#genre-cards {
+    row-gap: 50px;
+    column-gap: 20px;
+}
+
+.card {
+    width: 23%;
+    border: none;
+}
+
+#card {
+    border: none;
+    overflow: hidden;
+    box-shadow: 2px 4px 7px #333;
+}
+.card-group{
+    gap: 80px;
+}
+.books img{
+    width: 160px;
+    height: 250px;
+     box-shadow: 5px 5px 7px #333;
+}
+.card-title{
+    font-size: 23px;
+    margin-top: 10px;
+}
+.best-seller img{
+      width: 160px;
+    height: 250px;
+     box-shadow: 5px 5px 7px #333;
+}
+.best-seller h3{
+    font-size: 20px;
+}
+.second-section{
+    background-color: #f06d82;
+    gap: 190px;
+    padding: 30px 50px;
+}
+.second-section h3{
+    font-size: 45px;
+}
+
+.Images img{
+      width: 150px;
+}
+.bookstores{
+    margin-top: 50px;
+}
+.store-card{
+   
+}
+.store{
+    background-color: #f4f3f3;
+    padding: 10px 10px;
+  align-items: center;
+  justify-content: center;
+    
+}
+#store-image{
+      width: 170px;
+      height: 270px;
+        box-shadow: 5px 5px 7px #333;
+}
+.card-body{
+    margin-top: 10px;
+}
+/* footer */
+.logo{
+       background-image: url(Images/Rectangle\ 80.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 250px;
+    background-color: black;
+}
+.logo{
+   padding: 20px 550px ;
+}
+.logo img{
+      width: 270px; 
+}
+.footer {
+    background-color: black;
+}
+.Login{
+  margin-top: 50px;
+  color: white;
+  background-color: black;
+  padding: 5px 30px;
+  border: 1px solid white;
+  border-radius: 5px;
+}
+.Sign-up{
+     margin-top: 50px;
+  color: white;
+  background-color: #f3687f;
+  padding: 5px 30px;
+  border: none;
+  border-radius: 5px;
+}
+.footer-list{
+    justify-content: center;
+    text-align: center;
+    background-color: black;
+    padding: 8px 60px;
+    gap: 20px;
+}
+.google-store{
+gap: 20px;
+}
+.list li{
+    list-style: none;
+    font-size: 20px;
+}
+.last-footer{
+background-color: black;
+padding-top: 20px;
+}
+.last-footer p{
+    font-size: 20px;
+}
+
+/* Landing-page */
+@media screen and (max-width:576px) {
+    .Mobile {
+        background-color: white;
+        padding: 50px 40px;
+    }
+
+    .log {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logg {
+        display: flex;
+    }
+
+    .hero-section {
+        display: none;
+    }
+
+    .hero {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(Images/ae9efe62c7c4e1eac66a5bf1b3cc7dd7b1435760.jpg);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        height: 2000px;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+        font-weight: 500;
+        width: 80%;
+        color: white;
+    }
+
+    .genre {
+        padding: 5px 17px;
+    }
+
+    .card-img-overlay h5 {
+        font-size: 14px;
+        margin-top: 40%;
+        background-color: rgba(0, 0, 0, 0.68);
+        text-align: center;
+        color: white;
+        padding: 7px 0px;
+    }
+
+    .genre h3 {
+        font-size: 25px;
+        font-weight: 600;
+    }
+
+    .genre-cards {
+        display: flex;
+        flex-wrap: nowrap;
+    }
+
+    #genre-cards {
+        row-gap: 15px;
+        column-gap: 8px;
+    }
+
+    .card {
+        width: 45%;
+        border: none;
+    }
+
+    .card-img {
+        height: 100px;
+    }
+
+    #card {
+        border: none;
+        overflow: hidden;
+        box-shadow: 2px 4px 7px #333;
+    }
+
+    .card-img-overlay {
+        margin-top: -45px;
+    }
+
+    .new {
+        margin-bottom: 30px;
+    }
+
+    .new h3 {
+        font-size: 14px;
+    }
+
+    .card-group {
+        gap: 10px;
+    }
+
+    .books img {
+        width: 50px;
+        height: 90px;
+        box-shadow: 5px 5px 7px #333;
+    }
+
+    .card-title {
+        font-size: 8px;
+        margin-top: 10px;
+    }
+
+    #best {
+        padding: 0px 20px;
+        row-gap: 15px;
+        column-gap: 8px;
+    }
+
+    .best h3 {
+        font-size: 14px;
+    }
+
+    .best-seller img {
+        width: 50px;
+        height: 80px;
+        box-shadow: 5px 5px 7px #333;
+    }
+
+    .best-seller h4 {
+        font-size: 8px;
+    }
+
+    .best-seller h5 {
+        font-size: 6px;
+    }
+
+    .second-section {
+        text-align: center;
+        flex-direction: column;
+        background-color: #f06d82;
+        padding: 0px 10px;
+        gap: 30px;
+    }
+
+    .second-section h3 {
+        font-size: 35px;
+    }
+
+    .text {
+        margin: 0px;
+    }
+
+    .text img {
+        width: 120px;
+    }
+
+    .Images {
+        margin-top: 0px;
+    }
+
+    .Images img {
+        width: 100px;
+    }
+
+.bookstores {
+    margin-top: 50px;
+    justify-content: center;
+    margin-bottom: 50PX;
+}
+
+.store-card {
+    gap: 20px;
+    align-items: center;
+}
+
+.store h4 {
+    font-size: 20px;
+}
+
+.store {
+    padding: 15px 20px;
+    background-color: #f4f3f3;
+    align-items: center;
+    justify-content: center;
+}
+
+#store-image {
+    width: 170px;
+    height: 270px;
+    box-shadow: 5px 5px 7px #333;
+}
+
+.card-body {
+    margin-top: 10px;
+}
+
+
+    /* footer */
+    .logo {
+        background-image: url(Images/Rectangle\ 80.png);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        width: 100%;
+        height: 180px;
+        background-color: black;
+    }
+
+    .logo {
+        padding: 20px 50px;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .logo img {
+        width: 170px;
+    }
+    .footer {
+        background-color: #000000;
+        width: 100%;
+    }
+.Login{
+  margin-top: 30px;
+  color: white;
+  background-color: black;
+  padding: 3px 7px;
+  border: 1px solid white;
+  border-radius: 3px;
+}
+.Sign-up{
+     margin-top: 7px;
+  color: white;
+  background-color: #f3687f;
+  padding: 3px 7px;
+  border: none;
+  border-radius: 3px;
+}
+    .footer-list {
+        justify-content: center;
+        text-align: center;
+        background-color: black;
+        padding: 8px 20px;
+        gap: 2px;
+    }
+
+    .google-store img {
+        width: 30px;
+    }
+
+    .google-store {
+        background-color: black;
+        width: 100%;
+        text-align: center;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .footer-list {
+        padding: 0px 10px;
+        background-color: black;
+        width: 100%;
+        margin: 0px;
+    }
+
+    .list li {
+        list-style: none;
+        font-size: 12px;
+    }
+
+    .list ul li {
+        margin: 0%;
+    }
+
+    .last-footer {
+        background-color: black;
+        padding: 10px;
+        width: 100%;
+    }
+
+    .last-footer p {
+        font-size: 10px;
+    }
+
+    .last-footer div img {
+        width: 8px;
+    }
+}
+
+/* Tablet */
+@media (min-width:577px) and (max-width:768px) {
+    .Mobile {
+        background-color: white;
+        padding: 50px 40px;
+    }
+
+    .log {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logg {
+        display: flex;
+    }
+
+    .hero-section {
+        display: none;
+    }
+
+    .hero {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(Images/ae9efe62c7c4e1eac66a5bf1b3cc7dd7b1435760.jpg);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        height: 100vh;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .hero h2 {
+        text-align: center;
+        font-size: 40px;
+        font-weight: 500;
+        width: 90%;
+        color: white;
+    }
+
+    .genre {
+        padding: 0px 25px;
+    }
+
+    .card-img-overlay h5 {
+        font-size: 14px;
+        margin-top: 45%;
+        background-color: rgba(0, 0, 0, 0.68);
+        text-align: center;
+        color: white;
+        padding: 7px 0px;
+    }
+
+    .genre h3 {
+        font-size: 25px;
+        font-weight: 600;
+    }
+
+    .genre-cards {
+        display: flex;
+        flex-wrap: nowrap;
+    }
+
+    #genre-cards {
+        row-gap: 20px;
+        column-gap: 10px;
+    }
+
+    .card {
+        border: none;
+    }
+
+    .card-img {
+          width: 170px;
+        height: 120px;
+    }
+
+    #card {
+        border: none;
+        overflow: hidden;
+        box-shadow: 2px 4px 7px #333;
+    }
+
+    .card-img-overlay {
+        margin-top: -45px;
+    }
+
+    .new {
+        margin-bottom: 30px;
+    }
+
+    .new h3 {
+        font-size: 20px;
+    }
+
+    .card-group {
+        gap: 30px;
+    }
+
+    .books img {
+        width: 100px;
+        height: 150px;
+        box-shadow: 5px 5px 7px #333;
+    }
+
+    .card-title {
+        font-size: 15px;
+        margin-top: 10px;
+    }
+
+    #best {
+        padding: 0px 50px;
+        row-gap: 15px;
+        column-gap: 35px;
+    }
+
+    .best h3 {
+        font-size: 20px;
+    }
+
+    .best-seller img {
+        width: 100px;
+        height: 150px;
+        box-shadow: 5px 5px 7px #333;
+    }
+
+    .best-seller h4 {
+        font-size: 12px;
+    }
+      .card-group {
+        gap: 40px;
+    }
+
+    .second-section {
+        justify-content: center;
+        align-items: center;
+        background-color: #f06d82;
+        padding: 20px 10px;
+        gap: 30px;
+    }
+
+    .second-section h3 {
+        font-size: 30px;
+    }
+
+    .text {
+        margin: 0px;
+    }
+
+    .text img {
+        width: 120px;
+    }
+
+    .Images {
+        margin-top: 0px;
+    }
+
+    .Images img {
+        width: 90px;
+    }
+
+    .bookstores {
+        margin-top: 50px;
+        padding: 0px 20px;
+    }
+
+    .bookstores h4 {
+        font-size: 15px;
+    }
+  .store {
+        justify-content: center;
+        background-color: #f4f3f3;
+        align-items: center;
+        padding: 10px;
+    }
+
+    #store-image {
+        width: 120px;
+        height: 180px;
+        box-shadow: 2px 2px 3px #333;
+    }
+
+    .bookstores p {
+        font-size: 10px;
+    }
+
+    .bookstores span {
+        font-size: 10px;
+    }
+
+    .store p img {
+        width: 10px;
+    }
+
+    .store-card {
+        gap: 25px;
+        align-items: center;
+    }
+
+    .card-body {
+        margin-top: 6px;
+        line-height: 1px;
+    }
+
+  
+    /* footer */
+    .logo {
+        background-image: url(Images/Rectangle\ 80.png);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        width: 100%;
+        height: 180px;
+        background-color: black;
+    }
+
+    .logo {
+        padding: 20px 50px;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .logo img {
+        width: 170px;
+    }
+
+    .footer {
+        background-color: #000000;
+        width: 100%;
+    }
+
+    .footer-list {
+        justify-content: center;
+        text-align: center;
+        background-color: black;
+        padding: 8px 20px;
+        gap: 2px;
+    }
+
+    .google-store img {
+        width: 90px;
+    }
+
+    .google-store {
+        background-color: black;
+        width: 100%;
+        text-align: center;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .footer-list {
+        padding: 0px 10px;
+        background-color: black;
+        width: 100%;
+        margin: 0px;
+    }
+
+    .list li {
+        list-style: none;
+        font-size: 18px;
+    }
+
+    .list ul li {
+        margin: 0%;
+    }
+
+    .last-footer {
+        background-color: black;
+        padding: 10px;
+        width: 100%;
+    }
+
+    .last-footer p {
+        font-size: 15px;
+    }
+
+    .last-footer div img {
+        width: 12px;
+    }
+}
+
+/* laptop */
+@media (min-width:769px) and (max-width:1024px){
+   nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10px;
+    align-items: center;
+     text-align: center;
+}
+
+.log {
+    display: none;
+}
+
+.logg {
+    display: none;
+}
+
+.nav-links {
+    text-align: center;
+    display: flex;
+    font-size: 15px;
+    color: white;
+    gap: 100px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+}
+
+.hero-section {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(Images/ae9efe62c7c4e1eac66a5bf1b3cc7dd7b1435760.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    text-align: center;
+}
+
+.hero-section h2 {
+    font-size: 40px;
+    font-weight: 400;
+    color: white;
+    margin: 0%;
+}
+
+.heroo {
+    display: none;
+}
+    .genre {
+        padding: 0px 20px;
+    }
+
+    .card-img-overlay h5 {
+        font-size: 20px;
+        margin-top: 45%;
+        background-color: rgba(0, 0, 0, 0.68);
+        text-align: center;
+        color: white;
+        padding: 7px 0px;
+    }
+
+    .genre h3 {
+        font-size: 25px;
+        font-weight: 600;
+    }
+
+    .genre-cards {
+        display: flex;
+        flex-wrap: nowrap;
+    }
+
+    #genre-cards {
+        row-gap: 30px;
+        column-gap: 30px;
+    }
+
+  .card {
+    width: 20%;
+    border: none;
+}
+    .card-img {
+          width: 120px;
+        height: 140px;
+    }
+
+    #card {
+        border: none;
+        overflow: hidden;
+        box-shadow: 2px 4px 7px #333;
+    }
+
+    .card-img-overlay {
+        margin-top: -45px;
+    }
+
+    .new {
+        margin-bottom: 30px;
+    }
+
+    .new h3 {
+        font-size: 30px;
+    }
+
+    .card-group {
+        gap: 30px;
+    }
+
+    .books img {
+        width: 140px;
+        height: 200px;
+        box-shadow: 5px 5px 7px #333;
+    }
+
+    .card-title {
+        font-size: 18px;
+        margin-top: 10px;
+    }
+
+    #best {
+        padding: 0px 50px;
+        row-gap: 15px;
+        column-gap: 35px;
+    }
+
+    .best h3 {
+        font-size: 30px;
+    }
+
+    .best-seller img {
+       width: 140px;
+        height: 200px;
+        box-shadow: 5px 5px 7px #333;
+    }
+
+    .best-seller h4 {
+        font-size: 17px;
+    }
+      .card-group {
+        gap: 40px;
+    }
+
+    .second-section {
+        justify-content: space-between;
+        align-items: center;
+        background-color: #f06d82;
+        padding: 20px 40px;
+        /* gap: 30px; */
+    }
+
+    .second-section h3 {
+        font-size: 35px;
+    }
+
+    .text {
+        margin: 0px;
+    }
+
+    .text img {
+        width: 120px;
+    }
+
+    .Images {
+        margin-top: 0px;
+    }
+
+    .Images img {
+        width: 90px;
+    }
+
+    .bookstores {
+        margin-top: 50px;
+        padding: 0px 20px;
+    }
+
+    .bookstores h4 {
+        font-size: 24px;
+    }
+      .bookstores span {
+        font-size: 20px;
+    }
+       .bookstores p {
+        font-size: 15px;
+    }
+
+    .store p img {
+        width: 15px;
+    }
+
+    .card-body h4{
+        font-size: 18px;
+    }
+  .store {
+        justify-content: center;
+        background-color: #f4f3f3;
+        align-items: center;
+        padding: 10px;
+    }
+
+    #store-image {
+     width: 140px;
+        height: 200px;
+        box-shadow: 2px 2px 3px #333;
+    }
+
+    .store-card {
+        gap: 25px;
+        align-items: center;
+    }
+
+    .card-body {
+        margin-top: 6px;
+        /* line-height: 1px; */
+    }
+
+  
+    /* footer */
+    .logo {
+        background-image: url(Images/Rectangle\ 80.png);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        width: 100%;
+        height: 180px;
+        background-color: black;
+    }
+
+    .logo {
+        padding: 20px 50px;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .logo img {
+        width: 170px;
+    }
+
+    .footer {
+        background-color: #000000;
+        width: 100%;
+    }
+
+    .footer-list {
+        justify-content: center;
+        text-align: center;
+        background-color: black;
+        padding: 8px 20px;
+        gap: 2px;
+    }
+
+    .google-store img {
+        width: 90px;
+    }
+
+    .google-store {
+        background-color: black;
+        width: 100%;
+        text-align: center;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .footer-list {
+        padding: 0px 10px;
+        background-color: black;
+        width: 100%;
+        margin: 0px;
+    }
+
+    .list li {
+        list-style: none;
+        font-size: 18px;
+    }
+
+    .list ul li {
+        margin: 0%;
+    }
+
+    .last-footer {
+        background-color: black;
+        padding: 10px;
+        width: 100%;
+    }
+
+    .last-footer p {
+        font-size: 15px;
+    }
+
+    .last-footer div img {
+        width: 12px;
+    }
+}
